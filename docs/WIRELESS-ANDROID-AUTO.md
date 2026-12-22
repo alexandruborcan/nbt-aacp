@@ -52,6 +52,9 @@ The head unit's own Wi-Fi module is used, or a supported USB stick when one is p
 ([WIRELESS-LOCAL-WIFI.md](WIRELESS-LOCAL-WIFI.md)). The password of the car's network is what keeps others out (the car
 takes any phone's certificate), so do not set a simple one.
 
+The TL-WN823N v2/v3 (`2357:0109`, RTL8192EU) is 2.4 GHz-only and uses channel 6 when configured for channel 36 or
+`auto`. Its QNX build and hardware test are still pending; see [the adapter support table](WIRELESS-LOCAL-WIFI.md#what-it-needs).
+
 What happened over Bluetooth is in `btlink.log`, the session in `capture-N.log`.
 
 ---
